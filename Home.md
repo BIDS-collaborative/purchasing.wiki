@@ -1,7 +1,9 @@
 Welcome to the purchasing wiki!
 This serves as both a resource for the current members of the purchasing project, as well as documentation for the future.
 
-#Project Ideas: *italics* means in progress
+#Project Ideas: 
+
+*italics* means in progress
 
 **Things to consider**
 
