@@ -29,7 +29,7 @@ For any given metric, look for differences in:
 **Feature Creation**
 
 1. Efficiency variable. Lots of features might feed into something like this, so it'll take some creative thinking, but a single measure of "efficiency" for a given department, manufacturer, etc would be very useful.
-1. Department size. Find external information that tells us how big a department is in faculty/staff/students/etc. `For the Berkeley campus, this information is in CalAnswers.  I can try and retrieve it if anyone is interested in merging this information with the transactional data`
+1. Department size. Find external information that tells us how big a department is in faculty/staff/students/etc. `For the Berkeley campus, this information is in CalAnswers.  I can try and retrieve it if anyone is interested in merging this information with the transactional data --Andrew`
 1. Price per unit. Purchasing in bulk should yield higher prices. Fit regression models for the price per unit as a function of the total purchase size, find opportunities where we're not getting a good deal.
 1. Perishable. Find better purchasing practices for perishable vs. non-perishable. Maybe combine this with a seasonality analysis to see whether we should prioritize certain POs over others.
 1. *Time to completion. This should be a marker of total cost to the university for a given PO. See if this depends on the total cost of the purchase, season, dept, etc.* - Kai, with Juan
